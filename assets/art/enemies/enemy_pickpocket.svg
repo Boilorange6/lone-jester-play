@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <pattern id="htBg" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.1" fill="#00F0FF" opacity="0.1"/>
+    </pattern>
+    <linearGradient id="rimCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="65%" stop-color="#00C4E0"/>
+      <stop offset="100%" stop-color="#FFD60A"/>
+    </linearGradient>
+    <linearGradient id="bladeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#B8F8FF"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Midnight Black Comic Backdrop + Diagonal Halftone Slash -->
+  <rect width="512" height="512" fill="#0B0E17"/>
+  <polygon points="0,330 512,95 512,265 0,490" fill="#141B2E"/>
+  <polygon points="0,330 512,95 512,265 0,490" fill="url(#htBg)"/>
+
+  <!-- Electric Speed Lines -->
+  <polygon points="24,135 128,88 118,104 18,148" fill="#00F0FF"/>
+  <polygon points="392,76 496,36 488,52 384,88" fill="#FFD60A"/>
+  <polygon points="418,390 502,356 496,368 412,402" fill="#00F0FF" opacity="0.8"/>
+
+  <!-- Outer Neon Cyan + Gold Rim Glow Silhouette -->
+  <path d="M84,512 L106,336 L146,278 L128,176 L192,66 L262,48 L338,88 L368,178 L352,272 L408,324 L438,512 Z"
+        fill="none" stroke="url(#rimCyan)" stroke-width="14" stroke-linejoin="miter"/>
+
+  <!-- Jagged Cloak & Shoulders -->
+  <path d="M84,512 L106,336 L156,282 L344,274 L408,324 L438,512 Z"
+        fill="#161C2E" stroke="#090B12" stroke-width="10" stroke-linejoin="miter"/>
+  <!-- Hard Cel-Shading Shadows on Cloak -->
+  <polygon points="106,336 164,296 196,512 84,512" fill="#0D111C"/>
+  <polygon points="338,284 408,324 438,512 318,512" fill="#212B44"/>
+  <polyline points="154,332 232,396 298,354" fill="none" stroke="#090B12" stroke-width="9"/>
+
+  <!-- Angular Hood Exterior -->
+  <path d="M128,176 L192,66 L262,48 L338,88 L368,178 L350,282 L152,286 Z"
+        fill="#1D253B" stroke="#090B12" stroke-width="10" stroke-linejoin="miter"/>
+  <polygon points="262,48 338,88 368,178 332,272 288,162" fill="#2A3554"/>
+  <!-- Cyan Rim Highlight Inside Hood -->
+  <polyline points="140,174 196,78 260,60" fill="none" stroke="#00F0FF" stroke-width="6"/>
+
+  <!-- Deep Shadowed Face Opening -->
+  <polygon points="174,174 252,116 322,172 308,288 186,288" fill="#090B12" stroke="#090B12" stroke-width="8"/>
+
+  <!-- Pale Sharp Cheek / Brow Bridge under Shadow -->
+  <polygon points="196,184 254,168 308,184 300,224 204,224" fill="#DCE4F2" stroke="#090B12" stroke-width="5"/>
+  <!-- Brow Shadow Cast -->
+  <polygon points="194,174 254,160 310,176 306,196 254,186 198,196" fill="#090B12"/>
+
+  <!-- Piercing Narrowed Acid-Gold Eyes -->
+  <polygon points="205,196 244,205 236,216 208,210" fill="#FFD60A" stroke="#090B12" stroke-width="4"/>
+  <polygon points="299,196 260,205 268,216 296,210" fill="#FFD60A" stroke="#090B12" stroke-width="4"/>
+  <circle cx="229" cy="207" r="3.5" fill="#FFFFFF"/>
+  <circle cx="275" cy="207" r="3.5" fill="#FFFFFF"/>
+
+  <!-- Angular Lower Face Scarf Mask -->
+  <path d="M174,226 L254,236 L326,226 L336,306 L254,328 L166,306 Z"
+        fill="#242E47" stroke="#090B12" stroke-width="9" stroke-linejoin="miter"/>
+  <polyline points="184,254 254,266 320,254" fill="none" stroke="#090B12" stroke-width="6"/>
+  <polyline points="180,282 254,294 324,282" fill="none" stroke="#090B12" stroke-width="6"/>
+  <polyline points="178,236 254,246 322,236" fill="none" stroke="#00F0FF" stroke-width="4" opacity="0.8"/>
+
+  <!-- Curved Neon-Cyan Comic Dagger (Left Foreground) -->
+  <g transform="translate(88, 224) rotate(-18)">
+    <path d="M22,196 L40,148 C18,96 26,38 66,0 C50,58 58,108 76,144 L90,152 L54,206 Z"
+          fill="url(#bladeGrad)" stroke="#090B12" stroke-width="9" stroke-linejoin="miter"/>
+    <path d="M66,0 C44,44 38,94 56,142" fill="none" stroke="#00F0FF" stroke-width="6"/>
+    <!-- Gold Crossguard & Hilt -->
+    <polygon points="6,158 96,174 90,192 2,176" fill="#FFD60A" stroke="#090B12" stroke-width="8"/>
+    <polygon points="36,184 58,188 48,246 26,242" fill="#1A2032" stroke="#090B12" stroke-width="8"/>
+  </g>
+
+  <!-- Pinched Geometric Playing Card (Right Hand) -->
+  <g transform="translate(332, 266) rotate(14)">
+    <rect x="0" y="0" width="96" height="138" rx="8" fill="#FFFFFF" stroke="#090B12" stroke-width="8"/>
+    <rect x="10" y="10" width="76" height="118" rx="4" fill="#090B12"/>
+    <polygon points="48,22 76,69 48,116 20,69" fill="none" stroke="#FFD60A" stroke-width="4.5"/>
+    <polygon points="48,42 64,69 48,96 32,69" fill="#00F0FF"/>
+  </g>
+
+  <!-- Gloved Fingers Gripping the Stolen Card -->
+  <path d="M312,374 L378,342 L392,358 L334,392 L396,374 L404,394 L338,414 L388,408 L392,428 L314,446 L290,418 Z"
+        fill="#1D2436" stroke="#090B12" stroke-width="8" stroke-linejoin="miter"/>
+  <polyline points="318,376 376,348" fill="none" stroke="#FFD60A" stroke-width="4"/>
+</svg>
