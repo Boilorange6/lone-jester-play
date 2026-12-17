@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" width="512" height="768">
+  <defs>
+    <pattern id="ht" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#00F0FF" opacity="0.09"/>
+    </pattern>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE45E"/>
+      <stop offset="50%" stop-color="#FFD60A"/>
+      <stop offset="100%" stop-color="#E5A800"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#66F7FF"/>
+      <stop offset="50%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#00A8C6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pure white outer comic rim + pitch black ink frame -->
+  <rect x="0" y="0" width="200" height="300" rx="16" fill="#FFFFFF"/>
+  <rect x="5" y="5" width="190" height="290" rx="12" fill="#090B12"/>
+  <rect x="9" y="9" width="182" height="282" rx="9" fill="url(#ht)"/>
+
+  <!-- Outer Acid-Gold Structural Border -->
+  <rect x="13" y="13" width="174" height="274" rx="7" fill="none" stroke="url(#goldGrad)" stroke-width="3"/>
+
+  <!-- 4 Symmetrical Neon-Cyan Corner Triangles -->
+  <polygon points="19,19 46,19 19,46" fill="url(#cyanGrad)"/>
+  <polygon points="181,19 154,19 181,46" fill="url(#cyanGrad)"/>
+  <polygon points="19,281 46,281 19,254" fill="url(#cyanGrad)"/>
+  <polygon points="181,281 154,281 181,254" fill="url(#cyanGrad)"/>
+
+  <!-- Inner Corner Ink Cutouts -->
+  <polygon points="22,22 36,22 22,36" fill="#090B12"/>
+  <polygon points="178,22 164,22 178,36" fill="#090B12"/>
+  <polygon points="22,278 36,278 22,264" fill="#090B12"/>
+  <polygon points="178,278 164,278 178,264" fill="#090B12"/>
+
+  <!-- Top & Bottom Symmetrical Gold Chevrons -->
+  <polyline points="62,25 100,48 138,25" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-linejoin="miter"/>
+  <polyline points="74,25 100,40 126,25" fill="none" stroke="url(#cyanGrad)" stroke-width="2"/>
+  <polyline points="62,275 100,252 138,275" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-linejoin="miter"/>
+  <polyline points="74,275 100,260 126,275" fill="none" stroke="url(#cyanGrad)" stroke-width="2"/>
+
+  <!-- Left & Right Symmetrical Edge Notches -->
+  <polyline points="13,115 32,150 13,185" fill="none" stroke="url(#goldGrad)" stroke-width="3"/>
+  <polyline points="187,115 168,150 187,185" fill="none" stroke="url(#goldGrad)" stroke-width="3"/>
+  <polygon points="13,138 22,150 13,162" fill="url(#cyanGrad)"/>
+  <polygon points="187,138 178,150 187,162" fill="url(#cyanGrad)"/>
+
+  <!-- Center Vertical & Horizontal Axis Lines -->
+  <line x1="100" y1="48" x2="100" y2="252" stroke="url(#goldGrad)" stroke-width="2" opacity="0.55"/>
+  <line x1="32" y1="150" x2="168" y2="150" stroke="url(#goldGrad)" stroke-width="2" opacity="0.55"/>
+
+  <!-- Outer Bold Gold Diamond Frame -->
+  <polygon points="100,58 166,150 100,242 34,150" fill="#0D1220" stroke="url(#goldGrad)" stroke-width="4"/>
+
+  <!-- Mid Neon-Cyan Diamond -->
+  <polygon points="100,78 150,150 100,222 50,150" fill="#090B12" stroke="url(#cyanGrad)" stroke-width="3"/>
+
+  <!-- Inner Gold Star-Diamond -->
+  <polygon points="100,98 134,150 100,202 66,150" fill="#10182A" stroke="url(#goldGrad)" stroke-width="3"/>
+
+  <!-- Core Glowing Neon-Cyan Rhombus -->
+  <polygon points="100,122 120,150 100,178 80,150" fill="url(#cyanGrad)" stroke="#090B12" stroke-width="3"/>
+  <polygon points="100,136 110,150 100,164 90,150" fill="#090B12"/>
+  <polygon points="100,143 105,150 100,157 95,150" fill="#FFD60A"/>
+
+  <!-- Symmetrical 4 Sparkle Stars around Diamond -->
+  <path d="M52 72 L55 80 L63 83 L55 86 L52 94 L49 86 L41 83 L49 80 Z" fill="#FFD60A"/>
+  <path d="M148 72 L151 80 L159 83 L151 86 L148 94 L145 86 L137 83 L145 80 Z" fill="#FFD60A"/>
+  <path d="M52 206 L55 214 L63 217 L55 220 L52 228 L49 220 L41 217 L49 214 Z" fill="#FFD60A"/>
+  <path d="M148 206 L151 214 L159 217 L151 220 L148 228 L145 220 L137 217 L145 214 Z" fill="#FFD60A"/>
+</svg>
