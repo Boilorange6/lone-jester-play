@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <pattern id="htCyan2" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)">
+      <circle cx="4" cy="4" r="2.2" fill="#00F0FF" opacity="0.22"/>
+    </pattern>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07121E"/>
+      <stop offset="55%" stop-color="#0D1C30"/>
+      <stop offset="100%" stop-color="#090B12"/>
+    </linearGradient>
+    <linearGradient id="cyanMetal2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E0FCFF"/>
+      <stop offset="50%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg2)"/>
+  <polygon points="0,90 512,350 512,512 0,250" fill="#101D33"/>
+  <polygon points="0,90 512,350 512,512 0,250" fill="url(#htCyan2)"/>
+  <!-- Shattered Mirror Shards -->
+  <polygon points="24,44 134,88 86,138" fill="#00F0FF" opacity="0.78" stroke="#090B12" stroke-width="5"/>
+  <polygon points="486,62 384,96 424,154" fill="#FF2A5F" opacity="0.78" stroke="#090B12" stroke-width="5"/>
+  <polygon points="36,386 118,348 92,438" fill="#00F0FF" opacity="0.48"/>
+  <!-- Outer Silhouette -->
+  <path d="M68,512 L94,332 L152,276 L152,140 L206,68 L256,42 L306,68 L360,140 L360,276 L418,332 L444,512 Z" fill="#090B12" stroke="#00F0FF" stroke-width="10" stroke-linejoin="miter"/>
+  <!-- High Collar Aristocrat Coat -->
+  <path d="M80,512 L106,338 L168,284 L344,284 L406,338 L432,512 Z" fill="#131E34" stroke="#090B12" stroke-width="8"/>
+  <polygon points="154,296 116,188 182,232" fill="#00F0FF" stroke="#090B12" stroke-width="7"/>
+  <polygon points="358,296 396,188 330,232" fill="#FF2A5F" stroke="#090B12" stroke-width="7"/>
+  <!-- Split Mirror Mask: Left Cyan / Right Dark Crimson -->
+  <path d="M256,74 L170,136 L176,258 L256,316 Z" fill="url(#cyanMetal2)" stroke="#090B12" stroke-width="8"/>
+  <path d="M256,74 L342,136 L336,258 L256,316 Z" fill="#1C1024" stroke="#090B12" stroke-width="8"/>
+  <!-- Crown Crest -->
+  <polygon points="196,112 222,52 256,88 290,52 316,112" fill="#00F0FF" stroke="#090B12" stroke-width="7"/>
+  <polygon points="256,88 290,52 316,112 256,112" fill="#FF2A5F" stroke="#090B12" stroke-width="7"/>
+  <!-- Asymmetric Glowing Eyes -->
+  <polygon points="192,188 238,176 234,206 198,208" fill="#090B12"/>
+  <polygon points="204,190 230,184 226,200 206,202" fill="#FFFFFF"/>
+  <polygon points="320,188 274,176 278,206 314,208" fill="#FF2A5F"/>
+  <polygon points="308,190 282,184 286,200 306,202" fill="#FFD60A"/>
+  <!-- Central Crack Line -->
+  <polyline points="256,70 248,144 264,210 256,318" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+  <!-- Center Mirror Diamond Gem -->
+  <polygon points="256,336 286,382 256,428 226,382" fill="#00F0FF" stroke="#090B12" stroke-width="7"/>
+  <polygon points="256,336 286,382 256,428" fill="#FF2A5F" stroke="#090B12" stroke-width="7"/>
+  <!-- Act 2 Boss Badge -->
+  <rect x="352" y="382" width="104" height="44" rx="8" fill="#00F0FF" stroke="#090B12" stroke-width="6"/>
+  <text x="404" y="412" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="900" font-size="24" fill="#090B12">ACT II</text>
+</svg>

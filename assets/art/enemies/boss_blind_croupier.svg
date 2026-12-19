@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <pattern id="htGold1" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+      <circle cx="4" cy="4" r="2.1" fill="#FFD60A" opacity="0.22"/>
+    </pattern>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0E17"/>
+      <stop offset="55%" stop-color="#191426"/>
+      <stop offset="100%" stop-color="#090B12"/>
+    </linearGradient>
+    <linearGradient id="goldTrim1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF3A1"/>
+      <stop offset="50%" stop-color="#FFD60A"/>
+      <stop offset="100%" stop-color="#C98A00"/>
+    </linearGradient>
+    <linearGradient id="crimsonBand1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF2A5F"/>
+      <stop offset="50%" stop-color="#C41443"/>
+      <stop offset="100%" stop-color="#FF2A5F"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg1)"/>
+  <polygon points="0,350 512,92 512,262 0,512" fill="#181C2E"/>
+  <polygon points="0,350 512,92 512,262 0,512" fill="url(#htGold1)"/>
+  <polygon points="-10,110 180,32 168,54 -10,130" fill="#FFD60A" opacity="0.9"/>
+  <polygon points="354,68 520,6 520,26 344,86" fill="#FF2A5F" opacity="0.9"/>
+  <polygon points="392,412 520,358 520,376 382,428" fill="#FFD60A" opacity="0.7"/>
+  <!-- Outer Rim Silhouette -->
+  <path d="M74,512 L94,344 L156,288 L156,220 L132,162 L166,112 L176,58 L336,58 L346,112 L380,162 L356,220 L356,288 L418,344 L438,512 Z" fill="#090B12" stroke="#FFD60A" stroke-width="10" stroke-linejoin="miter"/>
+  <!-- Tuxedo Shoulders & Gold Lapels -->
+  <path d="M84,512 L104,352 L172,298 L340,298 L408,352 L428,512 Z" fill="#171E33" stroke="#090B12" stroke-width="8"/>
+  <polygon points="172,298 256,434 206,448 144,332" fill="url(#goldTrim1)" stroke="#090B12" stroke-width="6"/>
+  <polygon points="340,298 256,434 306,448 368,332" fill="url(#goldTrim1)" stroke="#090B12" stroke-width="6"/>
+  <polygon points="218,312 294,312 256,422" fill="#FFFFFF" stroke="#090B12" stroke-width="6"/>
+  <polygon points="236,326 276,326 256,360" fill="#FF2A5F" stroke="#090B12" stroke-width="5"/>
+  <!-- Croupier Top Hat -->
+  <polygon points="122,146 390,146 368,172 144,172" fill="#111624" stroke="#090B12" stroke-width="8"/>
+  <polygon points="164,146 184,54 328,54 348,146" fill="#1B2338" stroke="#090B12" stroke-width="8"/>
+  <rect x="171" y="114" width="170" height="24" fill="url(#goldTrim1)" stroke="#090B12" stroke-width="6"/>
+  <polygon points="256,74 274,94 256,114 238,94" fill="#FF2A5F" stroke="#090B12" stroke-width="5"/>
+  <!-- Face & Golden Blindfold Visor -->
+  <polygon points="178,172 334,172 322,280 256,314 190,280" fill="#DCE4F2" stroke="#090B12" stroke-width="8"/>
+  <polygon points="160,192 352,192 344,238 168,238" fill="url(#crimsonBand1)" stroke="#090B12" stroke-width="8"/>
+  <polygon points="178,204 334,204 330,214 182,214" fill="#FFD60A"/>
+  <!-- Glowing Blindfold Emblem -->
+  <polygon points="256,197 272,215 256,233 240,215" fill="#FFD60A" stroke="#090B12" stroke-width="4"/>
+  <!-- Smirk -->
+  <path d="M224,268 Q256,288 292,262" fill="none" stroke="#090B12" stroke-width="7" stroke-linecap="round"/>
+  <!-- Croupier Golden Poker Chip Held Left -->
+  <circle cx="112" cy="404" r="42" fill="url(#goldTrim1)" stroke="#090B12" stroke-width="8"/>
+  <circle cx="112" cy="404" r="24" fill="#0B0E17" stroke="#090B12" stroke-width="5"/>
+  <polygon points="112,388 124,404 112,420 100,404" fill="#FF2A5F"/>
+  <!-- Act 1 Boss Badge -->
+  <rect x="358" y="378" width="96" height="44" rx="8" fill="#FFD60A" stroke="#090B12" stroke-width="6"/>
+  <text x="406" y="408" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="900" font-size="24" fill="#090B12">ACT I</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <pattern id="htCrim3" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <circle cx="4" cy="4" r="2.2" fill="#FF2A5F" opacity="0.25"/>
+    </pattern>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#160711"/>
+      <stop offset="55%" stop-color="#220A19"/>
+      <stop offset="100%" stop-color="#090B12"/>
+    </linearGradient>
+    <linearGradient id="crimsonAura3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF2A5F"/>
+      <stop offset="55%" stop-color="#C41443"/>
+      <stop offset="100%" stop-color="#7F0B2A"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg3)"/>
+  <polygon points="0,330 512,64 512,250 0,500" fill="#230E1D"/>
+  <polygon points="0,330 512,64 512,250 0,500" fill="url(#htCrim3)"/>
+  <polygon points="-12,96 190,14 176,38 -12,118" fill="#FF2A5F"/>
+  <polygon points="342,58 522,-4 522,22 330,78" fill="#FFD60A"/>
+  <!-- Abyss Overlord Silhouette -->
+  <path d="M56,512 L84,322 L148,266 L112,114 L182,148 L216,52 L256,112 L296,52 L330,148 L400,114 L364,266 L428,322 L456,512 Z" fill="#090B12" stroke="#FF2A5F" stroke-width="11" stroke-linejoin="miter"/>
+  <!-- Royal Abyss Mantle -->
+  <path d="M68,512 L96,332 L166,276 L346,276 L416,332 L444,512 Z" fill="#170E1D" stroke="#090B12" stroke-width="8"/>
+  <polygon points="154,284 256,422 194,458 118,328" fill="url(#crimsonAura3)" stroke="#090B12" stroke-width="7"/>
+  <polygon points="358,284 256,422 318,458 394,328" fill="url(#crimsonAura3)" stroke="#090B12" stroke-width="7"/>
+  <!-- Horned Jester-Crown -->
+  <polygon points="156,184 114,96 204,148" fill="url(#crimsonAura3)" stroke="#090B12" stroke-width="8"/>
+  <polygon points="356,184 398,96 308,148" fill="url(#crimsonAura3)" stroke="#090B12" stroke-width="8"/>
+  <polygon points="196,154 218,58 256,118 294,58 316,154" fill="#FFD60A" stroke="#090B12" stroke-width="8"/>
+  <!-- Pale Skull-Mask Face -->
+  <polygon points="172,158 340,158 330,278 256,322 182,278" fill="#F8FAFC" stroke="#090B12" stroke-width="8"/>
+  <polygon points="194,196 244,208 232,232 196,222" fill="#090B12"/>
+  <polygon points="318,196 268,208 280,232 316,222" fill="#090B12"/>
+  <circle cx="220" cy="214" r="9" fill="#FF2A5F"/>
+  <circle cx="292" cy="214" r="9" fill="#FF2A5F"/>
+  <polygon points="204,264 256,294 308,264 294,288 256,306 218,288" fill="#090B12"/>
+  <!-- Golden Scale Emblem on Chest -->
+  <polygon points="256,348 288,392 256,436 224,392" fill="#FFD60A" stroke="#090B12" stroke-width="7"/>
+  <polygon points="256,368 272,392 256,416 240,392" fill="#FF2A5F"/>
+  <!-- Act 3 Boss Badge -->
+  <rect x="348" y="382" width="110" height="44" rx="8" fill="#FF2A5F" stroke="#090B12" stroke-width="6"/>
+  <text x="403" y="412" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="900" font-size="24" fill="#FFFFFF">ACT III</text>
+</svg>
